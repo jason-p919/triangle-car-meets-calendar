@@ -24,39 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cam-20261128@triangle-car-meets.local
-DTSTAMP:20260928T122423Z
-DTSTART;TZID=America/New_York:20261128T080000
-DTEND;TZID=America/New_York:20261128T110000
-SUMMARY:Caffeine & Machines — Triangle Town Center
-LOCATION:Triangle Town Center, 3761 Sumner Blvd, Raleigh, NC 27616
-DESCRIPTION:Last Saturday 8-11am. Free. All makes. Outside The Commons near Macy's.\nSource: https://raleighcarshows.com/venue/triangle-town-center-raleigh-nc/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Caffeine & Machines — Triangle Town Center
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ccr-holiday-20261128@triangle-car-meets.local
-DTSTAMP:20261026T121652Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261128T110000
-DTEND;TZID=America/New_York:20261128T140000
-SUMMARY:Cars and Coffee Raleigh — Holiday Classic Car Show & Market
-LOCATION:Boxyard RTP, 900 Park Offices Drive, Durham, NC 27713
-DESCRIPTION:Holiday Classic Car Show & Market with Boxyard RTP. 11am-2pm. Free for attendees. Family & pet friendly.\nSource: https://carsandcoffeeraleigh.org/event/holiday-classic-car-show-market/
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Cars and Coffee Raleigh — Holiday Classic Car Show & Market
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ccm-20261205@triangle-car-meets.local
 DTSTAMP:20260928T122423Z
 DTSTART;TZID=America/New_York:20261205T080000
@@ -176,6 +143,134 @@ DTEND;TZID=America/New_York:20270313T113000
 SUMMARY:Porsche Cary Cars & Coffee
 LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
 DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. Early 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270410@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270410T093000
+DTEND;TZID=America/New_York:20270410T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270508@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270508T093000
+DTEND;TZID=America/New_York:20270508T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270612@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270612T093000
+DTEND;TZID=America/New_York:20270612T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270710@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270710T093000
+DTEND;TZID=America/New_York:20270710T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270814@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270814T093000
+DTEND;TZID=America/New_York:20270814T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20270911@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20270911T093000
+DTEND;TZID=America/New_York:20270911T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20271009@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20271009T093000
+DTEND;TZID=America/New_York:20271009T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Porsche Cary Cars & Coffee
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pcc-20271113@triangle-car-meets.local
+DTSTAMP:20261130T131339Z
+DTSTART;TZID=America/New_York:20271113T093000
+DTEND;TZID=America/New_York:20271113T113000
+SUMMARY:Porsche Cary Cars & Coffee
+LOCATION:Porsche Cary, 700 Auto Park Blvd, Cary, NC 27511
+DESCRIPTION:2nd Saturday 9:30-11:30am. All marques. Free. 2027 from recurring listings.\nSource: https://cary.porsche.com/en/cars-and-coffee
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 BEGIN:VALARM
