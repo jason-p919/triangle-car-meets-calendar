@@ -24,22 +24,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ccm-20261205@triangle-car-meets.local
-DTSTAMP:20260928T122423Z
-DTSTART;TZID=America/New_York:20261205T080000
-DTEND;TZID=America/New_York:20261205T110000
-SUMMARY:Cars and Coffee Morrisville — Tuner Car Day
-LOCATION:Imperial Center, 5425 Page Road, Durham, NC 27703
-DESCRIPTION:Tuner Car Day (everything Modified). 8-11am.\nSource: https://carsandcoffeemorrisville.com/events
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Cars and Coffee Morrisville — Tuner Car Day
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pcc-20261212@triangle-car-meets.local
 DTSTAMP:20260928T122423Z
 DTSTART;TZID=America/New_York:20261212T093000
